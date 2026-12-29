@@ -41,7 +41,7 @@ services:
         - CMD
         - wget
         - -qO-
-        - http://127.0.0.1:3002/health/ready
+        - http://127.0.0.1:3001/health
 
   product-service:
     <<: *service-defaults
@@ -56,7 +56,7 @@ services:
         - CMD
         - wget
         - -qO-
-        - http://127.0.0.1:3002/health/ready
+        - http://127.0.0.1:3002/health
 
   cart-service:
     depends_on:
@@ -75,7 +75,7 @@ services:
         - CMD
         - wget
         - -qO-
-        - http://127.0.0.1:3002/health/ready
+        - http://127.0.0.1:3003/health
 
   order-service:
     depends_on:
@@ -100,7 +100,7 @@ services:
         - CMD
         - wget
         - -qO-
-        - http://127.0.0.1:3002/health/ready
+        - http://127.0.0.1:3004/health
 
   frontend:
     <<: *service-defaults
